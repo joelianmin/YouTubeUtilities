@@ -1,0 +1,14 @@
+# Hasil caption dan terjemahan
+*.txt
+*.srt
+*.vtt
+*.json
+!requirements.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# macOS
+.DS_Store
