@@ -119,3 +119,7 @@ python3 translate_file.py video_en.srt -o video_id.srt
 - `yt_caption.py` hanya bisa mengambil caption kalau video tersebut punya caption (manual atau otomatis).
 - YouTube bisa memblokir alamat IP yang mengirim terlalu banyak permintaan. Kalau itu terjadi, script menampilkan pesan error.
 - Hormati hak cipta pemilik video saat memakai atau membagikan caption yang diambil.
+
+## Lisensi
+
+Dirilis di bawah [Lisensi MIT](LICENSE).
